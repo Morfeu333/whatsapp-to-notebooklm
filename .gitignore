@@ -1,0 +1,65 @@
+# Dados pessoais e conversas
+Thiagocomplete/
+*.zip
+Conversa_Organizada/
+**/transcriptions_cache*.json
+**/Conversa_WhatsApp_*.txt
+**/Conversa_Completa_*.txt
+
+# Arquivos de midia WhatsApp
+PTT-*.opus
+PTT-*.ogg
+AUD-*.opus
+AUD-*.ogg
+AUD-*.mp3
+IMG-*.jpg
+IMG-*.jpeg
+IMG-*.png
+VID-*.mp4
+DOC-*.pdf
+
+# Chaves e credenciais
+.env
+*.env
+*api_key*
+*API_KEY*
+secrets/
+credentials/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+ENV/
+.venv/
+
+# Logs
+*.log
+logs_*.txt
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Obsidian
+.obsidian/
+
+# Claude
+.claude/
+
+# Temporarios
+*.tmp
+*.temp
+temp/
+tmp/
+WhatsApp-Export-Unpacker/
